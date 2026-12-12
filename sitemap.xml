@@ -5,6 +5,14 @@
 <loc>https://open-rbi.com/</loc>
 </url>
 <url>
+<loc>https://open-rbi.com/123/</loc>
+<lastmod>2026-12-12T13:21:37+10:00</lastmod>
+<image:image>
+<image:loc>https://open-rbi.com/media/posts/17/Screenshot-2026-12-12-123207.png</image:loc>
+<image:title><![CDATA[]]></image:title>
+</image:image>
+</url>
+<url>
 <loc>https://open-rbi.com/fulcrum-annotated-screenshots/</loc>
 <lastmod>2026-11-27T18:06:54+10:00</lastmod>
 <image:image>
@@ -34,9 +42,9 @@
 </url>
 <url>
 <loc>https://open-rbi.com/news/</loc>
-<lastmod>2026-12-12T10:32:55+10:00</lastmod>
+<lastmod>2026-12-12T12:07:38+10:00</lastmod>
 <image:image>
-<image:loc>https://open-rbi.com/media/posts/10/OpenRBI_-Breaking-free-to-file-based-independence.png</image:loc>
+<image:loc>https://open-rbi.com/media/posts/10/OpenRBI-breaks-free-from-databases.png</image:loc>
 <image:title><![CDATA[]]></image:title>
 </image:image>
 </url>
@@ -46,7 +54,7 @@
 </url>
 <url>
 <loc>https://open-rbi.com/open-rbi-2/</loc>
-<lastmod>2026-11-08T10:33:52+10:00</lastmod>
+<lastmod>2026-12-12T12:04:09+10:00</lastmod>
 <image:image>
 <image:loc>https://open-rbi.com/media/posts/3/Screenshot-2026-10-25-143058.png</image:loc>
 <image:title><![CDATA[]]></image:title>
@@ -66,7 +74,7 @@
 </url>
 <url>
 <loc>https://open-rbi.com/why/</loc>
-<lastmod>2026-10-26T12:29:20+10:00</lastmod>
+<lastmod>2026-12-12T12:04:21+10:00</lastmod>
 <image:image>
 <image:loc>https://open-rbi.com/media/posts/4/Screenshot-2026-10-25-143134.png</image:loc>
 <image:title><![CDATA[]]></image:title>
